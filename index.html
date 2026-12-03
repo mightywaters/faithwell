@@ -583,6 +583,17 @@ body.editmode #wheel .seg { cursor: pointer; }
 .scripbox h3 { margin: 0 0 2px !important; }
 .scripbox .note { margin: 0 0 4px; }
 .scripbox .vref { font-size: 0.86rem; padding: 6px 12px; min-height: 36px; display: inline-flex; align-items: center; }
+/* FaithWell colors: warm ivory by day, Midnight navy at night */
+:root { --bg: #FBF8F1; --surface: #FFFFFF; --line: #E8E1D3; --ink: #1C1A33; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0F1A2E; --surface: #1A2740; --line: #2B3A57; --segline: #1A2740; --ink: #F3F1FA; --muted: #CFCBE0; --focus: #C9B8FF; --ok: #6FE09D; }
+  :root:not([data-theme="light"]) .seg.faded { opacity: 0.78; }
+  :root:not([data-theme="light"]) .seg.dim { opacity: 0.45; }
+}
+:root[data-theme="dark"] { --bg: #0F1A2E; --surface: #1A2740; --line: #2B3A57; --segline: #1A2740; --ink: #F3F1FA; --muted: #CFCBE0; --focus: #C9B8FF; --ok: #6FE09D; }
+:root[data-theme="dark"] .seg.faded { opacity: 0.78; }
+:root[data-theme="dark"] .seg.dim { opacity: 0.45; }
+:root.hc { --muted: var(--ink); --line: var(--ink); }
 #wdDef.autofilled { animation: fwfill 0.9s; }
 @keyframes fwfill { 0% { background: color-mix(in srgb, var(--focus) 22%, var(--bg)); } 100% { background: var(--bg); } }
 </style>

@@ -1,5 +1,5 @@
 // FaithWell offline support. Change VERSION whenever you upload new files.
-const VERSION = "faithwell-v1";
+const VERSION = "faithwell-v2";
 const SHELL = ["./", "index.html", "install.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
