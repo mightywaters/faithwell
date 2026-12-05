@@ -20,6 +20,7 @@ Share page (shows how to add it to a home screen): https://mightywaters.github.i
 | `sw.js` | Offline support |
 | `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png` | App icons |
 | `og-image.jpg` | Picture shown when the link is shared |
+| `inter-tight-400.woff2` … `inter-tight-800.woff2` | The app's typeface (Inter Tight, SIL Open Font License) |
 | `dict/` | Dictionary, one file per letter, plus the WordNet license |
 
 ## Updating
@@ -28,4 +29,5 @@ After uploading changed files, open `sw.js` and change `faithwell-v1` to `faithw
 ## Credits
 - Dictionary meanings: WordNet 3.1, Princeton University (license in `dict/LICENSE.txt`).
 - Bible passages open on Bible Gateway.
+- Typeface: Inter Tight (SIL Open Font License).
 - Visit counts: GoatCounter.
