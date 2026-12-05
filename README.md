@@ -7,7 +7,7 @@ Share page (shows how to add it to a home screen): https://mightywaters.github.i
 
 ## What it does
 - Four-ring wheel: core feeling, feeling, shade, and a faith-based next step.
-- Every next step links to Bible verses (opens Bible Gateway, NIV).
+- Every next step shows its Bible verses in full, inside the app (Berean Standard Bible).
 - Users can edit the words on the wheel (tap **Edit words**, or press and hold a word). When a word is replaced, its meaning fills in from the built-in dictionary.
 - Check-ins, tally, reminders, backup and PIN lock all stay on the user's own device.
 
@@ -28,6 +28,6 @@ After uploading changed files, open `sw.js` and change `faithwell-v1` to `faithw
 
 ## Credits
 - Dictionary meanings: WordNet 3.1, Princeton University (license in `dict/LICENSE.txt`).
-- Bible passages open on Bible Gateway.
+- Scripture quotations: Berean Standard Bible (BSB), public domain (CC0).
 - Typeface: Inter Tight (SIL Open Font License).
 - Visit counts: GoatCounter.
